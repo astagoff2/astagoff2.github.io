@@ -354,6 +354,13 @@ main {
     color: var(--color-ink-muted);
 }
 
+.research-meta a {
+    color: var(--color-ink);
+    text-decoration: underline;
+    text-decoration-color: var(--color-border);
+    text-underline-offset: 0.2em;
+}
+
 .research-links {
     display: flex;
     flex-wrap: wrap;
