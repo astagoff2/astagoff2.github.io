@@ -76,7 +76,8 @@ header {
 
 .logo {
     font-family: var(--font-serif);
-    font-size: 1.5rem;
+    font-size: 1.7rem;
+    line-height: 1.1;
     font-weight: 500;
     letter-spacing: -0.03em;
     color: var(--color-ink);
